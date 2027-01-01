@@ -63,6 +63,8 @@ h1,h2,h3 {
   font-size:27px;
   color:var(--navy);
   cursor:pointer;
+  min-width:44px;
+  min-height:44px;
 }
 .nav {
   display:none;
@@ -75,7 +77,7 @@ h1,h2,h3 {
   min-width:210px;
 }
 .nav.open {display:flex;flex-direction:column}
-.nav a {color:var(--navy);padding:5px 0}
+.nav a {color:var(--navy);padding:8px 0}
 
 .hero {
   min-height:75vh;
@@ -105,54 +107,26 @@ section {padding:85px 0;scroll-margin-top:85px}
   align-items:start;
 }
 .profile-photo {
-  width:230px;
-  height:260px;
+  display:block;
+  width:100%;
+  max-width:250px;
+  aspect-ratio:1 / 1;
+  height:auto;
   object-fit:cover;
   object-position:center;
-  border-radius:4px;
+  border-radius:50%;
   background:#e7ebef;
+  margin-inline:auto;
 }
 .about-copy {font-size:1.04rem}
 .about-copy p {margin:0 0 20px}
 
-.research-item,.resource-item,.article-card {
+.research-item,.resource-item {
   padding:25px 0;
   border-bottom:1px solid #e5e5e5;
 }
 .research-item h3,.resource-item h3 {font-size:1.1rem}
 .status {font-size:.85rem;color:var(--muted)}
-.article-card {
-  border:1px solid #e7e7e7;
-  padding:30px;
-  background:white;
-  margin-bottom:25px;
-}
-.article-card h3 {font-size:1.35rem;line-height:1.6}
-.article-meta {font-size:.9rem;color:var(--muted)}
-.read-button {
-  display:inline-block;
-  margin-top:15px;
-  padding:10px 20px;
-  background:var(--navy);
-  color:white;
-}
-.article-body {
-  max-width:850px;
-  margin:auto;
-}
-.article-body h3 {margin-top:40px}
-.article-body p {margin-bottom:20px}
-.article-body li {margin-bottom:10px}
-.article-body blockquote {
-  border-left:4px solid var(--blue);
-  padding-left:20px;
-  color:#555;
-  font-style:italic;
-}
-.table-wrap {overflow-x:auto}
-table {border-collapse:collapse;width:100%;margin:25px 0}
-th,td {border:1px solid #ddd;padding:12px;text-align:left}
-th {background:#eef1f5;color:var(--navy)}
 
 .cv-link {
   display:inline-block;
@@ -171,6 +145,7 @@ th {background:#eef1f5;color:var(--navy)}
   align-items:center;
   gap:10px;
   font-weight:bold;
+  min-height:44px;
 }
 .contact-link svg {width:23px;height:23px;fill:currentColor}
 
@@ -191,10 +166,8 @@ footer {
 
 @media(max-width:700px) {
   .about-layout {grid-template-columns:1fr;gap:25px}
-  .profile-photo {width:200px;height:220px}
   section {padding:60px 0}
   .hero {min-height:65vh}
-  .article-card {padding:20px}
   .contact-links {flex-direction:column}
 }
 </style>
@@ -210,7 +183,6 @@ footer {
     <nav class="nav" id="navigation">
       <a href="#about">About Me</a>
       <a href="#research">Research</a>
-      <a href="#writing">Writing</a>
       <a href="#reading">Reading</a>
       <a href="#cv">CV</a>
       <a href="#contact">Contact</a>
@@ -238,9 +210,8 @@ footer {
     </div>
 
     <div class="about-layout">
-      <!-- YOUR PHOTO GOES HERE -->
       <img class="profile-photo"
-        src="daniel.jpg"
+        src="daniel.jpg.jpg"
         alt="Portrait of Daniel Bright Yakubu">
 
       <div class="about-copy">
@@ -294,133 +265,6 @@ footer {
       <strong>Do No Harm: Evaluating the Impacts of AI Systems</strong>
       <p>Applying evaluation and accountability perspectives to AI risks, benefits and real-world impacts.</p>
     </div>
-  </div>
-</section>
-
-<section id="writing">
-  <div class="wrap">
-    <div class="section-title">
-      <h2>Writing & Articles</h2>
-      <div class="rule"></div>
-    </div>
-
-    <div class="article-card">
-      <div class="article-meta">Essay · AI Governance · Humanitarian Technology</div>
-      <h3>Suppose Someone Killed My Doctor: Against the Chant of Decolonising AI</h3>
-      <p>By a humanitarian worker</p>
-      <p>An examination of the tension between decolonial critiques of artificial intelligence and the operational realities of humanitarian work. The essay argues for measurable accountability, local technical capacity, practical safeguards and evidence-based evaluation.</p>
-      <a class="read-button" href="#full-article">Read Article ↓</a>
-    </div>
-
-    <article class="article-body" id="full-article">
-      <h2>Suppose Someone Killed My Doctor</h2>
-      <p><strong>Against the chant of decolonising AI, by a humanitarian worker</strong></p>
-
-      <h3>Epistemic Status & Frontmatter</h3>
-      <p><strong>Epistemic Status:</strong> High confidence in the operational realities of humanitarian resource scarcity, the mechanical failure modes of large language models in low-resource languages, and the structural asymmetry of global compute infrastructure. Moderate-to-high confidence in the principal-agent diagnosis of why decolonial rhetoric persists inside aid institutions.</p>
-
-      <p><strong>Intended Audience:</strong> Effective altruists, AI safety and governance researchers, humanitarian technologists, and policymakers concerned with whether machine learning systems actually save lives under severe resource constraints.</p>
-
-      <p><strong>Methodological Note:</strong> I separate empirical measurements, structural hypotheses and personal cruxes throughout this essay.</p>
-
-      <h3>Epigraph & The Doctor</h3>
-      <blockquote>
-        "There is a tide in the affairs of men,<br>
-        Which, taken at the flood, leads on to fortune;<br>
-        Omitted, all the voyage of their life<br>
-        Is bound in shallows and in miseries."
-        <br>— William Shakespeare, Julius Caesar, Act IV, Scene 3
-      </blockquote>
-
-      <p>Imagine I am lying on a clinic floor in a district hospital where the generator has been rationing diesel since Tuesday, burning through a fever that has already driven my pulse past a hundred and thirty. A doctor walks through the curtain with an ampoule of broad-spectrum antibiotic and a syringe.</p>
-
-      <p>Before she breaks the glass, someone steps between us, takes the ampoule from her hand, and smashes it against the concrete wall. "Do not let her inject that," the person says. "The patent is held in Basel. The clinical trials were funded by a foundation in Seattle. The cold-chain logistics were designed by a consultancy in Geneva. Accepting this medicine reproduces colonial dependency."</p>
-
-      <p>You would not call that person a theorist. You would call them a killer, or at best someone whose abstraction has severed their connection to physical reality.</p>
-
-      <p>Yet when we move from antibiotics to machine learning systems deployed in humanitarian response, public health triage, agricultural forecasting, and cash-transfer targeting, an astonishingly similar argument is treated as sophisticated moral philosophy.</p>
-
-      <p>Let me be unambiguous at the outset. The grievances that animate this movement are real. The asymmetries of capital, compute, training data, and regulatory power between the global North and the global South are stark, quantifiable, and historically rooted.</p>
-
-      <p>My objection is not to the diagnosis of power asymmetry. My objection is to the therapeutic label—decolonisation—and the intellectual habits it induces.</p>
-
-      <h3>The Three Questions</h3>
-      <ul>
-        <li>What does the system do? Object-level capability, accuracy, failure modes, and safety.</li>
-        <li>Who can switch it off? Leverage, dependency, exit costs, data portability, and infrastructure control.</li>
-        <li>Where did it come from? Provenance, funding history, and institutional origin.</li>
-      </ul>
-
-      <p>When these three questions are fused into one ideological chant, we lose the ability to engineer solutions, build real leverage, or think clearly about provenance.</p>
-
-      <h3>Why the Fever Is Real: Shallow Ponds and Shrinking Budgets</h3>
-      <p>Before we debate the philosophy of technology, we need to establish the baseline temperature of the room. Humanitarian operations are not a philosophical thought experiment. They are an overcrowded shoreline where the water is rising and the lifeguards are running out of rope.</p>
-
-      <p>When budgets fall while crises compound, efficiency is not a neoliberal buzzword. Efficiency is the difference between a clinic staying open through the rainy season and a clinic locking its doors.</p>
-
-      <h3>Question 1: What the Machine Does</h3>
-      <p>When a large language model mistranslates a medical instruction into a low-resource African language, or hallucinates a legal entitlement in a refugee camp, critics often describe the failure as algorithmic colonialism. That phrase sounds radical, yet it is mechanistically empty. It tells an engineer nothing about why the model failed or how to fix it.</p>
-
-      <p>Low-resource language failures arise from limited training data, tokenizer fragmentation, sparse technical vocabulary and evaluation blindness. The remedy requires consentful data collection, native-speaker human evaluation and open, reproducible benchmarks built by African NLP researchers.</p>
-
-      <h3>Case Study: Anticipatory Flood Cash in Ibaji, Kogi State</h3>
-      <p>To see what happens when machine learning meets physical reality, consider anticipatory cash transfers in flood-prone communities. Forecasting systems can help deliver support before floodwaters destroy homes, livestock and livelihoods.</p>
-
-      <p>But the operational challenges remain: last-mile verification, hardware and connectivity fragility, identity mismatches, forecasting uncertainty and exclusion of people without phones or formal identification.</p>
-
-      <p>Practical accountability requires offline-first enrolment, local override authority, rapid appeals channels and published false-negative audits.</p>
-
-      <h3>The Shadow AI Governance Gap</h3>
-      <p>Humanitarian workers are already using AI, often without the formal institutional integration, data-protection pipelines or technical training necessary for responsible use. Engineering safe defaults matters more than moralising from the podium.</p>
-
-      <h3>Question 2: Who Can Switch It Off?</h3>
-      <p>Power is concrete: who controls the kill switch, who holds the data, and what happens if the vendor walks away or raises the price tenfold?</p>
-
-      <p>Real sovereignty requires data portability, open schemas, multi-supplier redundancy, manual fallbacks for life-critical services and local technical literacy.</p>
-
-      <h3>Question 3: Where It Came From</h3>
-      <p>Origin is a legitimate reason for heightened scrutiny, but not an absolute veto. Provenance can inform our prior beliefs and tell us where to look for hidden failure modes. It should not replace empirical evaluation.</p>
-
-      <h3>The Best Reply: Steelmanning Power and Epistemic Exclusion</h3>
-      <p>The strongest decolonial argument asks who defines what success means, who sets optimisation objectives, who controls evaluation metrics and why the people receiving the technology are absent when budgets are allocated.</p>
-
-      <p>I agree that optimisation objectives encode value judgements. The remedy should include co-designed objectives, local veto power over evaluation rubrics and direct capital allocation to local builders.</p>
-
-      <h3>Why the Chant Survives: Principal-Agent Problems and Donor Incentives</h3>
-      <p>In economics, a principal-agent problem arises when an agent is hired to act on behalf of a principal, but the agent's actions are hard to observe directly. The agent may then optimise for visible proxies rather than the principal's true goal.</p>
-
-      <p>In humanitarian technology, institutional incentives can reward governance rhetoric more readily than the difficult engineering work of maintaining reliable tools in the field.</p>
-
-      <h3>What We Could Be Doing by 2031</h3>
-      <p>Five operational priorities stand out:</p>
-      <ol>
-        <li>Local-language clinical and agricultural guidance.</li>
-        <li>Offline-compatible anticipatory aid and rapid appeals.</li>
-        <li>Grant-writing and procurement equity for local NGOs.</li>
-        <li>Auditable data retention, portability and deletion.</li>
-        <li>Open scientific and compute infrastructure pooling.</li>
-      </ol>
-
-      <h3>Cruxes: What Would Change My Mind</h3>
-      <p>I would reconsider my position if evidence showed that explicitly decolonial governance frameworks outperform technically identical projects on beneficiary reach, exclusion rates, compute mobilisation, shadow AI risk and regulatory leverage.</p>
-
-      <h3>Five Questions Before Funding Anyone</h3>
-      <ol>
-        <li>What specific human decision or physical bottleneck does this system improve?</li>
-        <li>How does the system behave when the network drops or the phone battery dies?</li>
-        <li>If your primary cloud vendor doubles prices or revokes API access, how quickly can you switch?</li>
-        <li>Which local nurses, farmers or district officers hold binding veto power over evaluation?</li>
-        <li>Twelve months after the grant ends, who pays the electricity and server bill?</li>
-      </ol>
-
-      <p>Look back at that clinic floor where we began. The fever is still climbing. The diesel tank is still running low. The doctor is still standing beside the bed with the ampoule in her hand.</p>
-
-      <blockquote>
-        Do not smash the medicine because you dislike the map of where the factory was built. Test the purity of the dose. Check the expiration date. Train local pharmacists to manufacture the next batch themselves, and build a cold chain that does not depend on a single foreign supplier.
-        <br><br>
-        Above all, let the doctor treat the patient.
-      </blockquote>
-    </article>
   </div>
 </section>
 

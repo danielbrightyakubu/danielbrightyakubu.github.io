@@ -1,123 +1,545 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Daniel Bright Yakubu is an economist interested in transformative AI, the economics of AI, and decolonising AI." />
-  <meta name="theme-color" content="#f7f7f7" />
-  <title>Daniel Bright Yakubu</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
-  <style>
-    :root{--navy:#192b49;--blue:#5682aa;--body:#42434a;--pale:#f8f7f6;--serif:'Libre Baskerville',Georgia,serif;--sans:'Lato',Arial,sans-serif}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.85;background:#fff}a{color:#426f9b;text-decoration:none}a:hover{text-decoration:underline}
-    .header{height:108px;background:#f7f7f8;display:flex;align-items:center;position:relative;z-index:5}.header-inner{width:min(1120px,calc(100% - 80px));margin:auto;display:flex;align-items:center;justify-content:space-between}.brand{font:700 1.65rem var(--serif);color:var(--navy)}.toggle{border:0;background:none;color:var(--navy);font-size:2rem;line-height:1;cursor:pointer;padding:4px}.nav{display:none;position:absolute;top:108px;left:0;right:0;background:#f7f7f8;padding:18px max(40px,calc((100% - 1120px)/2));box-shadow:0 8px 16px #17253c18}.nav.open{display:flex;flex-direction:column;gap:10px}.nav a{color:var(--navy);font-size:.98rem}
-    .hero{min-height:calc(100svh - 108px);display:flex;align-items:center;justify-content:center;text-align:center;color:white;padding:70px 24px;background:linear-gradient(rgba(25,48,79,.58),rgba(25,48,79,.58)),url('https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=2200&q=85') center/cover no-repeat}.hero-content{max-width:900px}.hero h1{font:700 clamp(2.5rem,6vw,4.1rem)/1.25 var(--serif);color:white;margin:0 0 30px}.hero p{font-size:clamp(1.05rem,2.3vw,1.45rem);font-weight:300;line-height:1.7;margin:22px 0;color:#f1f4f7}.hero .focus{font-size:clamp(1rem,2vw,1.25rem);margin-top:32px}
-    section{padding:88px 0;scroll-margin-top:20px}.wrap{width:min(1120px,calc(100% - 80px));margin:auto}h2{font:700 clamp(1.9rem,3.5vw,2.5rem)/1.35 var(--serif);color:var(--navy);margin:0 0 24px}.rule{height:4px;width:84px;background:var(--blue);margin:0 0 48px}.about{text-align:center}.portrait{width:250px;height:250px;max-width:65vw;max-height:65vw;border-radius:50%;margin:0 auto 48px;background:#e8edf2;display:flex;align-items:center;justify-content:center;color:var(--navy);font:700 3rem var(--serif);border:0}.about-copy{max-width:900px;margin:auto;font-size:1.12rem;line-height:2.05}.about-copy p{margin:0 0 24px}.interests{margin-top:20px}.muted{color:#68717d}
-    .research-block{margin:0 0 40px}.research-block h3{font:700 1.25rem var(--serif);color:var(--navy);margin:0 0 15px}.research-list{list-style:none;padding:0;margin:0}.research-list li{margin:0 0 22px}.year{font-size:.9rem;color:#68717d;margin-bottom:4px}.paper-title{font-weight:700;color:#303b4e}.description{margin:4px 0 0}.soft{background:var(--pale)}.resource-list{list-style:none;padding:0;margin:0}.resource-list li{padding:0 0 20px;margin:0 0 20px;border-bottom:1px solid #e8e8e8}.resource-list strong{display:block;color:#303b4e}.resource-list p{margin:3px 0}.cv-group{margin:0 0 32px}.cv-group h3{font:700 1.2rem var(--serif);color:var(--navy);margin:0 0 14px}.cv-group p{margin:0 0 14px}.contact{text-align:left}.contact p{margin:0 0 12px}.footer{padding:22px 0;background:#f7f7f8;color:#737b86;font-size:.85rem}.footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-    @media(min-width:850px){.header-inner{width:min(1120px,calc(100% - 80px))}.nav{left:auto;right:max(40px,calc((100% - 1120px)/2));width:260px;padding:20px 25px}.hero{min-height:calc(100vh - 108px)}}
-    @media(max-width:600px){.header{height:76px}.header-inner,.wrap{width:calc(100% - 52px)}.brand{font-size:1.4rem}.toggle{font-size:1.8rem}.nav{top:76px;padding:16px 26px}.hero{min-height:calc(100svh - 76px);padding:55px 28px}.hero h1{margin-bottom:24px}.hero p{line-height:1.65}.hero .focus{margin-top:28px}section{padding:64px 0}.rule{margin-bottom:38px}.portrait{width:220px;height:220px;margin-bottom:40px}.about-copy{font-size:1.04rem;line-height:1.9}.footer .wrap{display:block}.footer span{display:block;margin:4px 0}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Daniel Bright Yakubu — Economist researching transformative AI, economics of AI, AI safety and development in the Global South.">
+<title>Daniel Bright Yakubu | Economist & AI Researcher</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy:#192b49;
+  --blue:#5682aa;
+  --text:#42434a;
+  --muted:#747d89;
+  --soft:#f7f7f6;
+  --white:#fff;
+}
+
+* {box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {
+  margin:0;
+  color:var(--text);
+  font-family:'Lato',Arial,sans-serif;
+  line-height:1.85;
+  background:white;
+}
+a {color:var(--blue);text-decoration:none}
+a:hover {text-decoration:underline}
+h1,h2,h3 {
+  font-family:'Libre Baskerville',Georgia,serif;
+  color:var(--navy);
+}
+.header {
+  height:85px;
+  background:#f7f7f8;
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+.header-inner {
+  width:min(1120px,90%);
+  height:100%;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.brand {
+  font-family:'Libre Baskerville',serif;
+  font-weight:bold;
+  color:var(--navy);
+  font-size:1.15rem;
+}
+.menu-button {
+  background:none;
+  border:0;
+  font-size:27px;
+  color:var(--navy);
+  cursor:pointer;
+}
+.nav {
+  display:none;
+  position:absolute;
+  right:5%;
+  top:75px;
+  background:white;
+  padding:20px 30px;
+  box-shadow:0 8px 25px #0002;
+  min-width:210px;
+}
+.nav.open {display:flex;flex-direction:column}
+.nav a {color:var(--navy);padding:5px 0}
+
+.hero {
+  min-height:75vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:70px 20px;
+  background:linear-gradient(#192b49a8,#192b49a8),
+  url('https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=2000&q=85') center/cover;
+}
+.hero h1 {color:white;font-size:clamp(2.5rem,6vw,4.3rem)}
+.hero p {color:white;font-size:1.2rem}
+.hero .focus {font-size:1.05rem;letter-spacing:1px}
+
+.wrap {width:min(1050px,88%);margin:auto}
+section {padding:85px 0;scroll-margin-top:85px}
+.soft {background:var(--soft)}
+.section-title {text-align:center;margin-bottom:45px}
+.section-title h2 {font-size:2rem}
+.rule {height:4px;width:65px;background:var(--blue);margin:20px auto}
+
+.about-layout {
+  display:grid;
+  grid-template-columns:250px 1fr;
+  gap:55px;
+  align-items:start;
+}
+.profile-photo {
+  width:230px;
+  height:260px;
+  object-fit:cover;
+  object-position:center;
+  border-radius:4px;
+  background:#e7ebef;
+}
+.about-copy {font-size:1.04rem}
+.about-copy p {margin:0 0 20px}
+
+.research-item,.resource-item,.article-card {
+  padding:25px 0;
+  border-bottom:1px solid #e5e5e5;
+}
+.research-item h3,.resource-item h3 {font-size:1.1rem}
+.status {font-size:.85rem;color:var(--muted)}
+.article-card {
+  border:1px solid #e7e7e7;
+  padding:30px;
+  background:white;
+  margin-bottom:25px;
+}
+.article-card h3 {font-size:1.35rem;line-height:1.6}
+.article-meta {font-size:.9rem;color:var(--muted)}
+.read-button {
+  display:inline-block;
+  margin-top:15px;
+  padding:10px 20px;
+  background:var(--navy);
+  color:white;
+}
+.article-body {
+  max-width:850px;
+  margin:auto;
+}
+.article-body h3 {margin-top:40px}
+.article-body p {margin-bottom:20px}
+.article-body li {margin-bottom:10px}
+.article-body blockquote {
+  border-left:4px solid var(--blue);
+  padding-left:20px;
+  color:#555;
+  font-style:italic;
+}
+.table-wrap {overflow-x:auto}
+table {border-collapse:collapse;width:100%;margin:25px 0}
+th,td {border:1px solid #ddd;padding:12px;text-align:left}
+th {background:#eef1f5;color:var(--navy)}
+
+.cv-link {
+  display:inline-block;
+  border:1px solid var(--navy);
+  padding:12px 22px;
+  margin-top:15px;
+}
+.contact-links {
+  display:flex;
+  flex-wrap:wrap;
+  gap:25px;
+  margin-top:25px;
+}
+.contact-link {
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  font-weight:bold;
+}
+.contact-link svg {width:23px;height:23px;fill:currentColor}
+
+footer {
+  background:#f7f7f8;
+  padding:25px 0;
+  color:var(--muted);
+  font-size:.85rem;
+}
+.footer-inner {
+  width:88%;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+@media(max-width:700px) {
+  .about-layout {grid-template-columns:1fr;gap:25px}
+  .profile-photo {width:200px;height:220px}
+  section {padding:60px 0}
+  .hero {min-height:65vh}
+  .article-card {padding:20px}
+  .contact-links {flex-direction:column}
+}
+</style>
 </head>
+
 <body>
-  <header class="header">
-    <div class="header-inner">
-      <a class="brand" href="#home">Daniel Bright Yakubu</a>
-      <button class="toggle" aria-label="Open navigation" aria-expanded="false" onclick="const n=document.querySelector('.nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button>
-      <nav class="nav" aria-label="Main navigation">
-        <a href="#about">About Me</a><a href="#research">Research</a><a href="#cv">CV & Credentials</a><a href="#reading">Reading & Learning</a><a href="#contact">Contact Me</a>
-      </nav>
+
+<header class="header">
+  <div class="header-inner">
+    <a class="brand" href="#home">Daniel Bright Yakubu</a>
+    <button class="menu-button" id="menuButton"
+      aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="navigation">
+      <a href="#about">About Me</a>
+      <a href="#research">Research</a>
+      <a href="#writing">Writing</a>
+      <a href="#reading">Reading</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div>
+    <h1>Daniel Bright Yakubu</h1>
+    <p>Economist</p>
+    <p class="focus">
+      Transformative AI · Economics of AI · Decolonising AI
+    </p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-title">
+      <h2>About Me</h2>
+      <div class="rule"></div>
     </div>
-  </header>
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-content">
-        <h1>Daniel Bright Yakubu</h1>
-        <p>Economist</p>
-        <p class="focus">Transformative AI · Economics of AI · Decolonising AI</p>
-      </div>
-    </section>
 
-    <section class="about" id="about">
-      <div class="wrap">
-        <h2>About Me</h2><div class="rule"></div>
-        <div class="portrait" aria-label="Daniel Bright Yakubu initials">DBY</div>
-        <div class="about-copy">
-          <p>I am an economist with a BSc and MSc in Economics. Over the past seven years, I have worked in Monitoring, Evaluation and Learning (MEL), supporting development programmes and large-scale investments.</p>
-          <p>I have worked as a consultant with the World Bank on a billion-dollar education investment and led MEL systems for projects funded by the World Food Programme (WFP), the Global Fund, the Reaching the Last Mile (RLM) Fund, USAID and Gavi, working with organisations including CBM, eHealth Africa, ActionAid and ACF UK.</p>
-          <p>In March 2026, I left my professional MEL career to explore a fintech venture. Although the venture was not successful, the experience strengthened my interest in how technology, institutions and economic incentives shape outcomes.</p>
-          <p>Over the past eight months, I have focused my independent study on the Economics of Transformative AI, drawing on materials from BlueDot Impact and Stanford University. I have also completed BlueDot AI Safety training.</p>
-          <p>My current interests are transformative AI, the economics of AI, decolonising AI and the development of AI systems that do no harm. I am particularly interested in how these changes may affect economies, institutions and people in the Global South.</p>
-          <p>Outside research, I read, support my family business with operations and data, and explore opportunities aligned with my interests. I also enjoy football, although a ligament injury has meant spending more time away from the pitch.</p>
-          <p class="interests"><strong>Research interests:</strong> economics of transformative AI, economic growth, technology adoption, distribution, political economy, decolonising AI, AI safety and do-no-harm approaches to AI.</p>
-        </div>
-      </div>
-    </section>
+    <div class="about-layout">
+      <!-- YOUR PHOTO GOES HERE -->
+      <img class="profile-photo"
+        src="daniel.jpg"
+        alt="Portrait of Daniel Bright Yakubu">
 
-    <section class="soft" id="research">
-      <div class="wrap">
-        <h2>Research</h2><div class="rule"></div>
-        <div class="research-block">
-          <h3>Working Papers</h3>
-          <ul class="research-list">
-            <li><div class="year">Research direction · In development</div><div class="paper-title">The Economics of Transformative AI in the Global South: Growth, Distribution and Economic Agency</div><p class="description">I am interested in how transformative AI could reshape economic growth, labour, productivity and the distribution of economic power, and what this may mean for developing economies.</p></li>
-          </ul>
-        </div>
-        <div class="research-block">
-          <h3>Research Notes</h3>
-          <ul class="research-list">
-            <li><div class="year">Planned</div><div class="paper-title">Who Benefits from Transformative AI?</div><p class="description">Questions about who captures the economic gains from transformative AI, who bears its costs, and how these outcomes may differ across countries and groups.</p></li>
-            <li><div class="year">Planned</div><div class="paper-title">Decolonising AI and Economic Development</div><p class="description">Exploring ownership, data, infrastructure, representation and the ability of societies in the Global South to shape AI development.</p></li>
-            <li><div class="year">Planned</div><div class="paper-title">Do No Harm: Evaluating the Impacts of AI Systems</div><p class="description">Bringing an evaluation and accountability perspective to the assessment of AI risks, benefits and real-world impacts.</p></li>
-          </ul>
-        </div>
-        <div class="research-block">
-          <h3>Short Notes</h3>
-          <ul class="research-list">
-            <li><div class="year">Planned</div><div class="paper-title">Notes on the Economics of Transformative AI</div><p class="description">Short reflections on economic growth, automation, productivity, distribution and the institutions shaping transformative AI.</p></li>
-          </ul>
-        </div>
-        <div class="research-block">
-          <h3>Works in Progress</h3>
-          <ul class="research-list">
-            <li>Developing a research agenda on the economics of transformative AI.</li>
-            <li>Building a reading and research programme on decolonising AI and AI governance in the Global South.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
+      <div class="about-copy">
+        <p>I am an economist with a BSc and MSc in Economics. Over the past seven years, I have worked in Monitoring, Evaluation and Learning (MEL), supporting development programmes and large-scale investments.</p>
 
-    <section id="cv">
-      <div class="wrap">
-        <h2>CV & Credentials</h2><div class="rule"></div>
-        <div class="cv-group"><h3>Education</h3><p><strong>BSc in Economics</strong></p><p><strong>MSc in Economics</strong></p></div>
-        <div class="cv-group"><h3>Positions</h3><p><strong>Monitoring, Evaluation and Learning Professional</strong><br>More than seven years of experience across international development programmes.</p><p><strong>Consultant, World Bank</strong><br>Contributed to work on a billion-dollar education investment.</p><p><strong>MEL leadership and programme experience</strong><br>Projects funded by WFP, the Global Fund, RLM Fund, USAID and Gavi; organisations include CBM, eHealth Africa, ActionAid and ACF UK.</p></div>
-        <div class="cv-group"><h3>Independent Study & Training</h3><p><a href="https://bluedot.org/courses/economics-of-tai/4/1" target="_blank" rel="noopener">Economics of Transformative AI — BlueDot Impact</a></p><p>AI Safety training — BlueDot Impact</p><p>Independent study using materials from Stanford University.</p></div>
-      </div>
-    </section>
+        <p>I have worked as a consultant with the World Bank on a billion-dollar education investment and led MEL systems for projects funded by the World Food Programme (WFP), the Global Fund, the Reaching the Last Mile (RLM) Fund, USAID and Gavi, working with organisations including CBM, eHealth Africa, ActionAid and ACF UK.</p>
 
-    <section class="soft" id="reading">
-      <div class="wrap">
-        <h2>Reading & Learning</h2><div class="rule"></div>
-        <ul class="resource-list">
-          <li><strong><a href="https://bluedot.org/courses/economics-of-tai/4/1" target="_blank" rel="noopener">Economics of TAI — BlueDot Impact</a></strong><p>Current course resource. The link opens Unit 4: Explosive Growth.</p></li>
-          <li><strong><a href="https://youtube.com/playlist?list=PLQ9F4IqcaHKoGfl6q7FKWXxTCxBnH8j4r" target="_blank" rel="noopener">YouTube Playlist</a></strong><p>A learning playlist shared as part of my current study.</p></li>
-          <li><strong><a href="https://www.linkedin.com/in/daniel-bright-yakubu-prince2-mph-902816355" target="_blank" rel="noopener">Daniel Bright Yakubu — LinkedIn</a></strong><p>Professional profile and career background.</p></li>
-        </ul>
-      </div>
-    </section>
+        <p>In March 2026, I left my professional MEL career to explore a fintech venture. Although the venture was not successful, the experience strengthened my interest in how technology, institutions and economic incentives shape outcomes.</p>
 
-    <section id="contact">
-      <div class="wrap">
-        <h2>Contact Me</h2><div class="rule"></div>
-        <p>Have a question about my research or interested in a conversation about transformative AI, economics, development or decolonising AI?</p>
-        <p><a href="mailto:Yakubudanielbright@gmail.com">Yakubudanielbright@gmail.com</a></p>
-        <p><a href="https://www.linkedin.com/in/daniel-bright-yakubu-prince2-mph-902816355" target="_blank" rel="noopener">Connect with me on LinkedIn</a></p>
+        <p>Over the past eight months, I have focused my independent study on the Economics of Transformative AI, drawing on materials from BlueDot Impact and Stanford University. I have also completed BlueDot AI Safety training.</p>
+
+        <p>My current interests are transformative AI, the economics of AI, decolonising AI and the development of AI systems that do no harm. I am particularly interested in how these changes may affect economies, institutions and people in the Global South.</p>
+
+        <p>Outside research, I read, support my family business with operations and data, and explore opportunities aligned with my interests. I also enjoy football, although a ligament injury has meant spending more time away from the pitch.</p>
+
+        <p><strong>Research interests:</strong> Economics of transformative AI, economic growth, technology adoption, distribution, political economy, decolonising AI, AI safety and do-no-harm approaches to AI.</p>
       </div>
-    </section>
-  </main>
-  <footer class="footer"><div class="wrap"><span>© <span id="year">2027</span> Daniel Bright Yakubu</span><span>Economist · Transformative AI</span></div></footer>
-  <script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>{document.querySelector('.nav').classList.remove('open');document.querySelector('.toggle').setAttribute('aria-expanded','false')}));</script>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="research">
+  <div class="wrap">
+    <div class="section-title">
+      <h2>Research</h2>
+      <div class="rule"></div>
+    </div>
+
+    <h3>Working Paper</h3>
+    <div class="research-item">
+      <div class="status">Research direction · In development</div>
+      <h3>The Economics of Transformative AI in the Global South: Growth, Distribution and Economic Agency</h3>
+      <p>How could transformative AI reshape economic growth, labour, productivity and the distribution of economic power, and what might this mean for developing economies?</p>
+    </div>
+
+    <h3>Research Notes</h3>
+    <div class="research-item">
+      <div class="status">Planned</div>
+      <strong>Who Benefits from Transformative AI?</strong>
+      <p>Who captures the economic gains, who bears the costs, and how might these outcomes differ across countries and groups?</p>
+    </div>
+
+    <div class="research-item">
+      <div class="status">Planned</div>
+      <strong>Decolonising AI and Economic Development</strong>
+      <p>Exploring ownership, data, infrastructure, representation and the ability of societies in the Global South to shape AI development.</p>
+    </div>
+
+    <div class="research-item">
+      <div class="status">Planned</div>
+      <strong>Do No Harm: Evaluating the Impacts of AI Systems</strong>
+      <p>Applying evaluation and accountability perspectives to AI risks, benefits and real-world impacts.</p>
+    </div>
+  </div>
+</section>
+
+<section id="writing">
+  <div class="wrap">
+    <div class="section-title">
+      <h2>Writing & Articles</h2>
+      <div class="rule"></div>
+    </div>
+
+    <div class="article-card">
+      <div class="article-meta">Essay · AI Governance · Humanitarian Technology</div>
+      <h3>Suppose Someone Killed My Doctor: Against the Chant of Decolonising AI</h3>
+      <p>By a humanitarian worker</p>
+      <p>An examination of the tension between decolonial critiques of artificial intelligence and the operational realities of humanitarian work. The essay argues for measurable accountability, local technical capacity, practical safeguards and evidence-based evaluation.</p>
+      <a class="read-button" href="#full-article">Read Article ↓</a>
+    </div>
+
+    <article class="article-body" id="full-article">
+      <h2>Suppose Someone Killed My Doctor</h2>
+      <p><strong>Against the chant of decolonising AI, by a humanitarian worker</strong></p>
+
+      <h3>Epistemic Status & Frontmatter</h3>
+      <p><strong>Epistemic Status:</strong> High confidence in the operational realities of humanitarian resource scarcity, the mechanical failure modes of large language models in low-resource languages, and the structural asymmetry of global compute infrastructure. Moderate-to-high confidence in the principal-agent diagnosis of why decolonial rhetoric persists inside aid institutions.</p>
+
+      <p><strong>Intended Audience:</strong> Effective altruists, AI safety and governance researchers, humanitarian technologists, and policymakers concerned with whether machine learning systems actually save lives under severe resource constraints.</p>
+
+      <p><strong>Methodological Note:</strong> I separate empirical measurements, structural hypotheses and personal cruxes throughout this essay.</p>
+
+      <h3>Epigraph & The Doctor</h3>
+      <blockquote>
+        "There is a tide in the affairs of men,<br>
+        Which, taken at the flood, leads on to fortune;<br>
+        Omitted, all the voyage of their life<br>
+        Is bound in shallows and in miseries."
+        <br>— William Shakespeare, Julius Caesar, Act IV, Scene 3
+      </blockquote>
+
+      <p>Imagine I am lying on a clinic floor in a district hospital where the generator has been rationing diesel since Tuesday, burning through a fever that has already driven my pulse past a hundred and thirty. A doctor walks through the curtain with an ampoule of broad-spectrum antibiotic and a syringe.</p>
+
+      <p>Before she breaks the glass, someone steps between us, takes the ampoule from her hand, and smashes it against the concrete wall. "Do not let her inject that," the person says. "The patent is held in Basel. The clinical trials were funded by a foundation in Seattle. The cold-chain logistics were designed by a consultancy in Geneva. Accepting this medicine reproduces colonial dependency."</p>
+
+      <p>You would not call that person a theorist. You would call them a killer, or at best someone whose abstraction has severed their connection to physical reality.</p>
+
+      <p>Yet when we move from antibiotics to machine learning systems deployed in humanitarian response, public health triage, agricultural forecasting, and cash-transfer targeting, an astonishingly similar argument is treated as sophisticated moral philosophy.</p>
+
+      <p>Let me be unambiguous at the outset. The grievances that animate this movement are real. The asymmetries of capital, compute, training data, and regulatory power between the global North and the global South are stark, quantifiable, and historically rooted.</p>
+
+      <p>My objection is not to the diagnosis of power asymmetry. My objection is to the therapeutic label—decolonisation—and the intellectual habits it induces.</p>
+
+      <h3>The Three Questions</h3>
+      <ul>
+        <li>What does the system do? Object-level capability, accuracy, failure modes, and safety.</li>
+        <li>Who can switch it off? Leverage, dependency, exit costs, data portability, and infrastructure control.</li>
+        <li>Where did it come from? Provenance, funding history, and institutional origin.</li>
+      </ul>
+
+      <p>When these three questions are fused into one ideological chant, we lose the ability to engineer solutions, build real leverage, or think clearly about provenance.</p>
+
+      <h3>Why the Fever Is Real: Shallow Ponds and Shrinking Budgets</h3>
+      <p>Before we debate the philosophy of technology, we need to establish the baseline temperature of the room. Humanitarian operations are not a philosophical thought experiment. They are an overcrowded shoreline where the water is rising and the lifeguards are running out of rope.</p>
+
+      <p>When budgets fall while crises compound, efficiency is not a neoliberal buzzword. Efficiency is the difference between a clinic staying open through the rainy season and a clinic locking its doors.</p>
+
+      <h3>Question 1: What the Machine Does</h3>
+      <p>When a large language model mistranslates a medical instruction into a low-resource African language, or hallucinates a legal entitlement in a refugee camp, critics often describe the failure as algorithmic colonialism. That phrase sounds radical, yet it is mechanistically empty. It tells an engineer nothing about why the model failed or how to fix it.</p>
+
+      <p>Low-resource language failures arise from limited training data, tokenizer fragmentation, sparse technical vocabulary and evaluation blindness. The remedy requires consentful data collection, native-speaker human evaluation and open, reproducible benchmarks built by African NLP researchers.</p>
+
+      <h3>Case Study: Anticipatory Flood Cash in Ibaji, Kogi State</h3>
+      <p>To see what happens when machine learning meets physical reality, consider anticipatory cash transfers in flood-prone communities. Forecasting systems can help deliver support before floodwaters destroy homes, livestock and livelihoods.</p>
+
+      <p>But the operational challenges remain: last-mile verification, hardware and connectivity fragility, identity mismatches, forecasting uncertainty and exclusion of people without phones or formal identification.</p>
+
+      <p>Practical accountability requires offline-first enrolment, local override authority, rapid appeals channels and published false-negative audits.</p>
+
+      <h3>The Shadow AI Governance Gap</h3>
+      <p>Humanitarian workers are already using AI, often without the formal institutional integration, data-protection pipelines or technical training necessary for responsible use. Engineering safe defaults matters more than moralising from the podium.</p>
+
+      <h3>Question 2: Who Can Switch It Off?</h3>
+      <p>Power is concrete: who controls the kill switch, who holds the data, and what happens if the vendor walks away or raises the price tenfold?</p>
+
+      <p>Real sovereignty requires data portability, open schemas, multi-supplier redundancy, manual fallbacks for life-critical services and local technical literacy.</p>
+
+      <h3>Question 3: Where It Came From</h3>
+      <p>Origin is a legitimate reason for heightened scrutiny, but not an absolute veto. Provenance can inform our prior beliefs and tell us where to look for hidden failure modes. It should not replace empirical evaluation.</p>
+
+      <h3>The Best Reply: Steelmanning Power and Epistemic Exclusion</h3>
+      <p>The strongest decolonial argument asks who defines what success means, who sets optimisation objectives, who controls evaluation metrics and why the people receiving the technology are absent when budgets are allocated.</p>
+
+      <p>I agree that optimisation objectives encode value judgements. The remedy should include co-designed objectives, local veto power over evaluation rubrics and direct capital allocation to local builders.</p>
+
+      <h3>Why the Chant Survives: Principal-Agent Problems and Donor Incentives</h3>
+      <p>In economics, a principal-agent problem arises when an agent is hired to act on behalf of a principal, but the agent's actions are hard to observe directly. The agent may then optimise for visible proxies rather than the principal's true goal.</p>
+
+      <p>In humanitarian technology, institutional incentives can reward governance rhetoric more readily than the difficult engineering work of maintaining reliable tools in the field.</p>
+
+      <h3>What We Could Be Doing by 2031</h3>
+      <p>Five operational priorities stand out:</p>
+      <ol>
+        <li>Local-language clinical and agricultural guidance.</li>
+        <li>Offline-compatible anticipatory aid and rapid appeals.</li>
+        <li>Grant-writing and procurement equity for local NGOs.</li>
+        <li>Auditable data retention, portability and deletion.</li>
+        <li>Open scientific and compute infrastructure pooling.</li>
+      </ol>
+
+      <h3>Cruxes: What Would Change My Mind</h3>
+      <p>I would reconsider my position if evidence showed that explicitly decolonial governance frameworks outperform technically identical projects on beneficiary reach, exclusion rates, compute mobilisation, shadow AI risk and regulatory leverage.</p>
+
+      <h3>Five Questions Before Funding Anyone</h3>
+      <ol>
+        <li>What specific human decision or physical bottleneck does this system improve?</li>
+        <li>How does the system behave when the network drops or the phone battery dies?</li>
+        <li>If your primary cloud vendor doubles prices or revokes API access, how quickly can you switch?</li>
+        <li>Which local nurses, farmers or district officers hold binding veto power over evaluation?</li>
+        <li>Twelve months after the grant ends, who pays the electricity and server bill?</li>
+      </ol>
+
+      <p>Look back at that clinic floor where we began. The fever is still climbing. The diesel tank is still running low. The doctor is still standing beside the bed with the ampoule in her hand.</p>
+
+      <blockquote>
+        Do not smash the medicine because you dislike the map of where the factory was built. Test the purity of the dose. Check the expiration date. Train local pharmacists to manufacture the next batch themselves, and build a cold chain that does not depend on a single foreign supplier.
+        <br><br>
+        Above all, let the doctor treat the patient.
+      </blockquote>
+    </article>
+  </div>
+</section>
+
+<section class="soft" id="reading">
+  <div class="wrap">
+    <div class="section-title">
+      <h2>Reading & Learning</h2>
+      <div class="rule"></div>
+    </div>
+
+    <div class="resource-item">
+      <h3><a href="https://bluedot.org/courses/economics-of-tai/4/1" target="_blank">Economics of Transformative AI — BlueDot Impact</a></h3>
+      <p>Current course resource. Unit 4: Explosive Growth.</p>
+    </div>
+
+    <div class="resource-item">
+      <h3><a href="https://youtube.com/playlist?list=PLQ9F4IqcaHKoGfl6q7FKWXxTCxBnH8j4r" target="_blank">YouTube Learning Playlist</a></h3>
+      <p>Learning materials and lectures.</p>
+    </div>
+
+    <div class="resource-item">
+      <h3><a href="https://slatestarcodex.com/2019/04/22/1960-the-year-the-singularity-was-cancelled/" target="_blank">1960: The Year the Singularity Was Cancelled</a></h3>
+      <p>Scott Alexander — reflections on technological progress and the singularity.</p>
+    </div>
+
+    <div class="resource-item">
+      <h3><a href="https://inferencemagazine.substack.com/p/how-much-economic-growth-from-ai" target="_blank">How Much Economic Growth from AI?</a></h3>
+      <p>Inference Magazine — economic growth and artificial intelligence.</p>
+    </div>
+
+    <div class="resource-item">
+      <h3><a href="https://www.globalprioritiesinstitute.org/wp-content/uploads/Philip-Trammell-and-Anton-Korinek_economic-growth-under-transformative-ai.pdf" target="_blank">Economic Growth under Transformative AI</a></h3>
+      <p>Philip Trammell and Anton Korinek — Global Priorities Institute.</p>
+    </div>
+
+    <div class="resource-item">
+      <h3><a href="https://www.linkedin.com/in/daniel-bright-yakubu-prince2-mph-902816355" target="_blank">Daniel Bright Yakubu — LinkedIn</a></h3>
+      <p>Professional profile and career background.</p>
+    </div>
+  </div>
+</section>
+
+<section id="cv">
+  <div class="wrap">
+    <div class="section-title">
+      <h2>Curriculum Vitae</h2>
+      <div class="rule"></div>
+    </div>
+
+    <p>For my professional experience, education, credentials and career background, please see my CV.</p>
+
+    <a class="cv-link"
+      href="https://docs.google.com/document/d/1RBSpGzzz31Am1Qqelk5bGIgDg0mPskGN3PJlWA06A-w/edit?usp=sharing"
+      target="_blank" rel="noopener">
+      View My CV ↗
+    </a>
+  </div>
+</section>
+
+<section class="soft" id="contact">
+  <div class="wrap">
+    <div class="section-title">
+      <h2>Contact Me</h2>
+      <div class="rule"></div>
+    </div>
+
+    <p>Interested in research, collaboration or conversations about transformative AI, economics, development and AI governance? Get in touch.</p>
+
+    <div class="contact-links">
+      <a class="contact-link" href="mailto:Yakubudanielbright@gmail.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+        </svg>
+        Yakubudanielbright@gmail.com
+      </a>
+
+      <a class="contact-link"
+        href="https://www.linkedin.com/in/daniel-bright-yakubu-prince2-mph-902816355"
+        target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.45 2H3.55C2.69 2 2 2.69 2 3.55v16.9c0 .86.69 1.55 1.55 1.55h16.9c.86 0 1.55-.69 1.55-1.55V3.55C22 2.69 21.31 2 20.45 2zM8 19H5V9h3v10zM6.5 7.7A1.7 1.7 0 1 1 6.5 4.3a1.7 1.7 0 0 1 0 3.4zM19 19h-3v-4.9c0-1.17-.02-2.68-1.63-2.68-1.63 0-1.88 1.27-1.88 2.59V19h-3V9h2.88v1.37h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.61 2 3.61 4.6V19z"/>
+        </svg>
+        Connect on LinkedIn
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <span>© <span id="year"></span> Daniel Bright Yakubu</span>
+    <span>Economist · Transformative AI · Economics of AI</span>
+  </div>
+</footer>
+
+<script>
+const menuButton = document.getElementById('menuButton');
+const navigation = document.getElementById('navigation');
+
+menuButton.addEventListener('click', () => {
+  navigation.classList.toggle('open');
+  menuButton.setAttribute(
+    'aria-expanded',
+    navigation.classList.contains('open')
+  );
+});
+
+navigation.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    navigation.classList.remove('open');
+    menuButton.setAttribute('aria-expanded','false');
+  });
+});
+
+document.getElementById('year').textContent =
+  new Date().getFullYear();
+</script>
+
 </body>
 </html>

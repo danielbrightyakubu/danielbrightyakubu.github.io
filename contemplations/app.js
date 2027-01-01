@@ -247,6 +247,7 @@ const essay = {
 };
 
 function renderIndex() {
+  document.title = "My Contemplations";
   document.querySelector(".nav-link[href='#/']").classList.add("active");
   document.querySelector(".nav-link[href='#/about']").classList.remove("active");
   document.getElementById("app").innerHTML = `
@@ -276,13 +277,21 @@ function renderArticle() {
   document.querySelector(".nav-link[href='#/about']").classList.remove("active");
   const isAlmsware = location.hash === "#/essay/almsware-why-i-defend-the-foreign-bridge";
   const activeEssay = isAlmsware ? window.almswareEssay : essay;
+  document.title = activeEssay.title;
   const contents = isAlmsware ? `
           <a href="#almsware">Almsware</a>
+          <a href="#map">The map and territory</a>
           <a href="#givewell">The GiveWell standard</a>
           <a href="#identity">My own path</a>
-          <a href="#eden">Help and agency</a>
+          <a href="#eden">Eden, grace, and agency</a>
           <a href="#safety">AI safety</a>
-          <a href="#africa">The Africa opportunity</a>
+          <a href="#africa">African work underway</a>
+          <a href="#almsware-philosopher">The philosophical test</a>
+          <a href="#safety-room">Entering the safety room</a>
+          <a href="#sovereignty">Sovereignty and exit</a>
+          <a href="#objection">The strongest objection</a>
+          <a href="#money">Follow the money</a>
+          <a href="#build">What to build next</a>
           <a href="#closing">Cross the bridge</a>
   ` : `
           <a href="#method">The claim types</a>
@@ -322,6 +331,7 @@ function renderArticle() {
 }
 
 function renderAbout() {
+  document.title = "My Contemplations";
   document.querySelector(".nav-link[href='#/']").classList.remove("active");
   document.querySelector(".nav-link[href='#/about']").classList.add("active");
   document.getElementById("app").innerHTML = `

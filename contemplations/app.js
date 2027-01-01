@@ -279,12 +279,11 @@ function renderArticle() {
   const contents = isAlmsware ? `
           <a href="#almsware">Almsware</a>
           <a href="#givewell">The GiveWell standard</a>
+          <a href="#identity">My own path</a>
           <a href="#eden">Help and agency</a>
           <a href="#safety">AI safety</a>
-          <a href="#pathways">Concrete pathways</a>
-          <a href="#local">Local sovereignty</a>
-          <a href="#counterarguments">The strongest objection</a>
-          <a href="#research">The next decade</a>
+          <a href="#africa">The Africa opportunity</a>
+          <a href="#closing">Cross the bridge</a>
   ` : `
           <a href="#method">The claim types</a>
           <a href="#fever">The humanitarian counterfactual</a>

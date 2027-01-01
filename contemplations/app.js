@@ -254,6 +254,12 @@ function renderIndex() {
       <div class="index-kicker">Essays</div>
       <h1 class="index-title">On technology, institutions, and human consequences.</h1>
       <div class="essay-list">
+        <a class="essay-row" href="#/essay/almsware-why-i-defend-the-foreign-bridge">
+          <div class="essay-row-meta">${window.almswareEssay.category} · ${window.almswareEssay.date} · ${window.almswareEssay.readTime}</div>
+          <h2>${window.almswareEssay.title}</h2>
+          <p>${window.almswareEssay.deck}</p>
+          <span>Read essay →</span>
+        </a>
         <a class="essay-row" href="#/essay/suppose-someone-killed-my-doctor">
           <div class="essay-row-meta">${essay.category} · ${essay.date} · ${essay.readTime}</div>
           <h2>${essay.title}</h2>
@@ -268,23 +274,18 @@ function renderIndex() {
 function renderArticle() {
   document.querySelector(".nav-link[href='#/']").classList.add("active");
   document.querySelector(".nav-link[href='#/about']").classList.remove("active");
-  document.getElementById("app").innerHTML = `
-    <article class="article-shell">
-      <header class="article-header">
-        <div class="article-category">${essay.category}</div>
-        <h1 class="article-title">${essay.title}</h1>
-        <p class="article-deck">${essay.deck}</p>
-        <div class="article-byline">
-          <span>${essay.date}</span>
-          <span>·</span>
-          <span>${essay.readTime}</span>
-        </div>
-      </header>
-      <div class="article-layout">
-        <aside class="article-actions"><a class="back-link" href="#/">← All writings</a></aside>
-        <div class="article-body">${essay.body}</div>
-        <aside class="toc">
-          <p class="toc-title">Contents</p>
+  const isAlmsware = location.hash === "#/essay/almsware-why-i-defend-the-foreign-bridge";
+  const activeEssay = isAlmsware ? window.almswareEssay : essay;
+  const contents = isAlmsware ? `
+          <a href="#almsware">Almsware</a>
+          <a href="#givewell">The GiveWell standard</a>
+          <a href="#eden">Help and agency</a>
+          <a href="#safety">AI safety</a>
+          <a href="#pathways">Concrete pathways</a>
+          <a href="#local">Local sovereignty</a>
+          <a href="#counterarguments">The strongest objection</a>
+          <a href="#research">The next decade</a>
+  ` : `
           <a href="#method">The claim types</a>
           <a href="#fever">The humanitarian counterfactual</a>
           <a href="#capability">What the machine does</a>
@@ -295,6 +296,25 @@ function renderArticle() {
           <a href="#provenance">What origin tells us</a>
           <a href="#steelman">The strongest objection</a>
           <a href="#cruxes">What would change my mind?</a>
+  `;
+  document.getElementById("app").innerHTML = `
+    <article class="article-shell">
+      <header class="article-header">
+        <div class="article-category">${activeEssay.category}</div>
+        <h1 class="article-title">${activeEssay.title}</h1>
+        <p class="article-deck">${activeEssay.deck}</p>
+        <div class="article-byline">
+          <span>${activeEssay.date}</span>
+          <span>·</span>
+          <span>${activeEssay.readTime}</span>
+        </div>
+      </header>
+      <div class="article-layout">
+        <aside class="article-actions"><a class="back-link" href="#/">← All writings</a></aside>
+        <div class="article-body">${activeEssay.body}</div>
+        <aside class="toc">
+          <p class="toc-title">Contents</p>
+          ${contents}
         </aside>
       </div>
     </article>

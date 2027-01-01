@@ -15,7 +15,7 @@ const essay = {
   title: "Suppose Someone Killed My Doctor",
   deck: "On humanitarian AI, the difference between useful tools and legitimate institutions, and why provenance should prompt scrutiny rather than settle the verdict.",
   category: "Technology",
-  date: "January 2027",
+  date: "December 18, 2026",
   readTime: "28 min read",
   body: `
     <blockquote class="epigraph">“There is a tide in the affairs of men, which, taken at the flood, leads on to fortune.”<br><span>— William Shakespeare, <em>Julius Caesar</em>, Act IV, Scene 3</span></blockquote>
